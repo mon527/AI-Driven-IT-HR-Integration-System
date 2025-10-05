@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Driven IT-HR Integration System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-Driven IT-HR Integration System</h1>
+            <p class="subtitle">Streamlined Onboarding & Exit Management Platform</p>
+            
+            <div class="nav-tabs">
+                <button class="nav-tab active" onclick="switchTab('dashboard')">Dashboard</button>
+                <button class="nav-tab" onclick="switchTab('integrations')">Integrations</button>
+                <button class="nav-tab" onclick="switchTab('onboarding')">Onboarding</button>
+                <button class="nav-tab" onclick="switchTab('offboarding')">Exit Management</button>
+                <button class="nav-tab" onclick="switchTab('automation')">Automation</button>
+                <button class="nav-tab" onclick="switchTab('ai-insights')">AI Insights</button>
+                <button class="nav-tab" onclick="switchTab('compliance')">Compliance</button>
+            </div>
+        </header>
+
+        <!-- Dashboard Tab -->
+        <div id="dashboard" class="tab-content active">
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>Active Onboardings</h3>
+                    <div class="stat-value">24</div>
+                    <div class="stat-trend">↑ 12% vs last month</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending Offboardings</h3>
+                    <div class="stat-value">8</div>
+                    <div class="stat-trend down">↓ 5% vs last month</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 30%"></div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <h3>Automated Tasks</h3>
+                    <div class="stat-value">156</div>
+                    <div class="stat-trend">↑ 28% efficiency</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <h3>Avg. Onboarding Time</h3>
+                    <div class="stat-value">2.3<span style="font-size: 16px;">days</span></div>
+                    <div class="stat-trend">↓ 40% improvement</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Recent Activity</h2>
+                    <button class="btn btn-secondary" onclick="refreshDashboard()">Refresh</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Action</th>
+                            <th>Status</th>
+                            <th>Time</th>
+                            <th>Progress</th>
+                        </tr>
+                    </thead>
+                    <tbody id="activityTable">
+                        <tr>
+                            <td><strong>Sarah Johnson</strong><br><small>Engineering</small></td>
+                            <td>Onboarding</td>
+                            <td><span class="status-badge status-in-progress">In Progress</span></td>
+                            <td>2 hours ago</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mike Chen</strong><br><small>Marketing</small></td>
+                            <td>Offboarding</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                            <td>5 hours ago</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 25%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Emily Rodriguez</strong><br><small>Sales</small></td>
+                            <td>Onboarding</td>
+                            <td><span class="status-badge status-completed">Completed</span></td>
+                            <td>1 day ago</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 100%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Integrations Tab -->
+        <div id="integrations" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">System Integrations Overview</h2>
+                    <button class="btn btn-primary" onclick="syncAllSystems()">Sync All Systems</button>
+                </div>
+
+                <div class="alert alert-success">
+                    <strong>All Systems Connected:</strong> Real-time data synchronization active across all platforms. Last sync: 2 minutes ago.
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="stat-card">
+                        <h3>Connected Systems</h3>
+                        <div class="stat-value">8</div>
+                        <div class="stat-trend">100% uptime</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>API Calls Today</h3>
+                        <div class="stat-value">2,847</div>
+                        <div class="stat-trend">↑ 15% vs yesterday</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Automated Actions</h3>
+                        <div class="stat-value">156</div>
+                        <div class="stat-trend">This week</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Sync Errors</h3>
+                        <div class="stat-value">0</div>
+                        <div class="stat-trend">All clear</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HRIS Integration -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">HRIS Integration</h2>
+                    <span class="status-badge status-active">Connected</span>
+                </div>
+                
+                <div class="integration-details">
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Workday HRIS</h4>
+                            <p>Employee data, org structure, compensation</p>
+                            <div class="integration-stats">
+                                <span>Last Sync: 2 min ago</span> • 
+                                <span>342 employees synced</span> • 
+                                <span>Status: <strong>Active</strong></span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('HRIS')">Configure</button>
+                    </div>
+
+                    <div class="integration-features">
+                        <h4>Automated Data Flows:</h4>
+                        <ul>
+                            <li>New hire data automatically pulled on employee creation</li>
+                            <li>Job changes trigger role-based access updates</li>
+                            <li>Termination dates sync for offboarding automation</li>
+                            <li>Org chart updates reflect in access provisioning</li>
+                            <li>Manager assignments trigger notification workflows</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IT Identity & Access Management -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Identity & Access Management</h2>
+                    <span class="status-badge status-active">Connected</span>
+                </div>
+
+                <div class="integration-grid">
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Active Directory / Azure AD</h4>
+                            <p>User accounts, groups, authentication</p>
+                            <div class="integration-stats">
+                                <span>342 accounts managed</span> • 
+                                <span>Real-time sync</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('AD')">Configure</button>
+                    </div>
+
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Okta SSO</h4>
+                            <p>Single sign-on, MFA, application access</p>
+                            <div class="integration-stats">
+                                <span>87 apps connected</span> • 
+                                <span>Status: Active</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('Okta')">Configure</button>
+                    </div>
+
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Microsoft 365</h4>
+                            <p>Email, Teams, SharePoint, OneDrive</p>
+                            <div class="integration-stats">
+                                <span>Email provisioning: Automated</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('M365')">Configure</button>
+                    </div>
+
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Slack Workspace</h4>
+                            <p>Team collaboration, channels, apps</p>
+                            <div class="integration-stats">
+                                <span>Auto-provisioning enabled</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('Slack')">Configure</button>
+                    </div>
+                </div>
+
+                <div class="integration-features">
+                    <h4>Automated IAM Actions:</h4>
+                    <ul>
+                        <li>Account creation across all platforms on hire date</li>
+                        <li>Role-based access provisioning based on job title</li>
+                        <li>Group membership automated by department/team</li>
+                        <li>Immediate access revocation on termination</li>
+                        <li>Password reset automation and MFA enrollment</li>
+                        <li>Privilege escalation tracking and alerts</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Workflow Automation -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Workflow Automation Engine</h2>
+                    <span class="status-badge status-active">Running</span>
+                </div>
+
+                <div class="integration-grid">
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>Zapier / Make.com</h4>
+                            <p>Cross-platform workflow automation</p>
+                            <div class="integration-stats">
+                                <span>47 active workflows</span> • 
+                                <span>2,847 executions today</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('Automation')">Manage</button>
+                    </div>
+
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>ServiceNow / Jira</h4>
+                            <p>Ticketing, IT service management</p>
+                            <div class="integration-stats">
+                                <span>Auto-ticket creation enabled</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('ITSM')">Configure</button>
+                    </div>
+                </div>
+
+                <div class="integration-features">
+                    <h4>Active Automation Workflows:</h4>
+                    <ul>
+                        <li>New hire → Create accounts in AD, M365, Slack, GitHub</li>
+                        <li>New hire → Order equipment, ship to address, track delivery</li>
+                        <li>Role change → Update permissions across all systems</li>
+                        <li>Termination → Revoke all access, backup data, create exit ticket</li>
+                        <li>Manager change → Update approvals, org chart, permissions</li>
+                        <li>Failed login attempts → Alert security team, lock account</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- AI & Analytics Layer -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">AI Intelligence Layer</h2>
+                    <span class="status-badge status-active">Learning</span>
+                </div>
+
+                <div class="integration-details">
+                    <div class="integration-item">
+                        <div class="integration-icon"></div>
+                        <div class="integration-info">
+                            <h4>AI Analytics Engine</h4>
+                            <p>Machine learning models for predictive insights</p>
+                            <div class="integration-stats">
+                                <span>Processing 50,000+ data points daily</span> • 
+                                <span>95.3% prediction accuracy</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" onclick="viewIntegrationDetails('AI')">View Models</button>
+                    </div>
+
+                    <div class="integration-features">
+                        <h4>AI Capabilities:</h4>
+                        <ul>
+                            <li><strong>Predictive Analytics:</strong> Forecast hiring needs, capacity planning</li>
+                            <li><strong>Anomaly Detection:</strong> Unusual access patterns, security threats</li>
+                            <li><strong>Risk Scoring:</strong> Departing employee data exfiltration risk</li>
+                            <li><strong>Process Optimization:</strong> Identify bottlenecks, suggest improvements</li>
+                            <li><strong>Compliance Monitoring:</strong> Auto-detect policy violations</li>
+                            <li><strong>Natural Language Processing:</strong> Parse HR documents, extract data</li>
+                            <li><strong>Recommendation Engine:</strong> Suggest role-based access, training needs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integration Architecture Diagram -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Integration Architecture</h2>
+                </div>
+
+                <div class="architecture-diagram">
+                    <div class="arch-layer">
+                        <h4>AI Intelligence Layer</h4>
+                        <p>Predictive Analytics • Anomaly Detection • Risk Scoring</p>
+                    </div>
+                    <div class="arch-arrow">|</div>
+                    <div class="arch-layer">
+                        <h4>Automation & Orchestration</h4>
+                        <p>Workflow Engine • Business Rules • Event Triggers</p>
+                    </div>
+                    <div class="arch-arrow">|</div>
+                    <div class="arch-layer arch-core">
+                        <h4>Integration Hub (API Gateway)</h4>
+                        <p>REST APIs • Webhooks • Real-time Sync • Data Transform</p>
+                    </div>
+                    <div class="arch-arrow">|</div>
+                    <div class="arch-systems">
+                        <div class="arch-system">
+                            <strong>HRIS</strong>
+                            <small>Workday</small>
+                        </div>
+                        <div class="arch-system">
+                            <strong>IAM</strong>
+                            <small>AD/Okta</small>
+                        </div>
+                        <div class="arch-system">
+                            <strong>M365</strong>
+                            <small>Email/Teams</small>
+                        </div>
+                        <div class="arch-system">
+                            <strong>Slack</strong>
+                            <small>Collaboration</small>
+                        </div>
+                        <div class="arch-system">
+                            <strong>ITSM</strong>
+                            <small>ServiceNow</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- API Health Monitor -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">API Health Monitor</h2>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>System</th>
+                            <th>Status</th>
+                            <th>Response Time</th>
+                            <th>Success Rate</th>
+                            <th>Last Error</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Workday HRIS</strong></td>
+                            <td><span class="status-badge status-active">Online</span></td>
+                            <td>142ms</td>
+                            <td>99.8%</td>
+                            <td>None</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Azure AD</strong></td>
+                            <td><span class="status-badge status-active">Online</span></td>
+                            <td>89ms</td>
+                            <td>100%</td>
+                            <td>None</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Okta</strong></td>
+                            <td><span class="status-badge status-active">Online</span></td>
+                            <td>156ms</td>
+                            <td>99.9%</td>
+                            <td>None</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Microsoft 365</strong></td>
+                            <td><span class="status-badge status-active">Online</span></td>
+                            <td>203ms</td>
+                            <td>99.5%</td>
+                            <td>None</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Slack API</strong></td>
+                            <td><span class="status-badge status-active">Online</span></td>
+                            <td>98ms</td>
+                            <td>100%</td>
+                            <td>None</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Onboarding Tab -->
+        <div id="onboarding" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">New Employee Onboarding</h2>
+                    <button class="btn btn-primary" onclick="openModal('newOnboardingModal')">Start Onboarding</button>
+                </div>
+
+                <div class="employee-list" id="onboardingList">
+                    <div class="employee-card">
+                        <div class="employee-avatar">SJ</div>
+                        <div class="employee-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Senior Software Engineer • Engineering</p>
+                            <p>Start Date: Oct 10, 2025</p>
+                            <p>Progress: 65% • 13 of 20 tasks completed</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span class="status-badge status-in-progress">In Progress</span>
+                            <button class="btn btn-secondary" onclick="viewWorkflow('Sarah Johnson', 'onboarding')">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="employee-card">
+                        <div class="employee-avatar">DL</div>
+                        <div class="employee-info">
+                            <h4>David Lee</h4>
+                            <p>Product Manager • Product</p>
+                            <p>Start Date: Oct 12, 2025</p>
+                            <p>Progress: 30% • 6 of 20 tasks completed</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span class="status-badge status-pending">Pending</span>
+                            <button class="btn btn-secondary" onclick="viewWorkflow('David Lee', 'onboarding')">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="employee-card">
+                        <div class="employee-avatar">ER</div>
+                        <div class="employee-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Sales Executive • Sales</p>
+                            <p>Start Date: Oct 1, 2025</p>
+                            <p>Progress: 100% • 20 of 20 tasks completed</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span class="status-badge status-completed">Completed</span>
+                            <button class="btn btn-secondary" onclick="viewWorkflow('Emily Rodriguez', 'onboarding')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offboarding Tab -->
+        <div id="offboarding" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Exit Management</h2>
+                    <button class="btn btn-primary" onclick="openModal('newOffboardingModal')">Start Exit Process</button>
+                </div>
+
+                <div class="alert alert-warning">
+                    <strong>Security Alert:</strong> 3 employees have access expiring in the next 7 days. AI has automatically scheduled access review.
+                </div>
+
+                <div class="employee-list" id="offboardingList">
+                    <div class="employee-card">
+                        <div class="employee-avatar">MC</div>
+                        <div class="employee-info">
+                            <h4>Mike Chen</h4>
+                            <p>Marketing Manager • Marketing</p>
+                            <p>Last Day: Oct 15, 2025</p>
+                            <p>Progress: 45% • 9 of 20 tasks completed</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span class="status-badge status-in-progress">In Progress</span>
+                            <button class="btn btn-secondary" onclick="viewWorkflow('Mike Chen', 'offboarding')">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="employee-card">
+                        <div class="employee-avatar">JD</div>
+                        <div class="employee-info">
+                            <h4>Jessica Davis</h4>
+                            <p>HR Specialist • Human Resources</p>
+                            <p>Last Day: Oct 20, 2025</p>
+                            <p>Progress: 15% • 3 of 20 tasks completed</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span class="status-badge status-pending">Pending</span>
+                            <button class="btn btn-secondary" onclick="viewWorkflow('Jessica Davis', 'offboarding')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Automation Tab -->
+        <div id="automation" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Automation Workflows</h2>
+                    <button class="btn btn-primary" onclick="openModal('newAutomationModal')">Create Workflow</button>
+                </div>
+
+                <div class="alert alert-success">
+                    <strong>All systems operational:</strong> 12 active automation workflows running smoothly. 156 tasks automated this week across HRIS, IAM, and collaboration platforms.
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Workflow Name</th>
+                            <th>Trigger</th>
+                            <th>Integrated Systems</th>
+                            <th>Success Rate</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Complete Account Provisioning</strong></td>
+                            <td>New hire confirmed in HRIS</td>
+                            <td>Azure AD, M365, Slack, Okta</td>
+                            <td>98.5%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Role-Based Access Control</strong></td>
+                            <td>Role assigned in Workday</td>
+                            <td>AD Groups, Okta, M365, Slack</td>
+                            <td>99.2%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Equipment Ordering</strong></td>
+                            <td>5 days before start date</td>
+                            <td>HRIS, ServiceNow, Asset Mgmt</td>
+                            <td>96.8%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Complete Access Revocation</strong></td>
+                            <td>Last day reached in HRIS</td>
+                            <td>AD, Okta, M365, Slack, All Apps</td>
+                            <td>99.8%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Manager Change Sync</strong></td>
+                            <td>Org change in Workday</td>
+                            <td>AD, Email, Approval Workflows</td>
+                            <td>97.3%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Department Transfer</strong></td>
+                            <td>Department change in HRIS</td>
+                            <td>AD Groups, M365, Slack Channels</td>
+                            <td>98.9%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Security Alert Response</strong></td>
+                            <td>Anomaly detected by AI</td>
+                            <td>AD, Okta, Security Team, ITSM</td>
+                            <td>100%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Compliance Remediation</strong></td>
+                            <td>AI detects compliance gap</td>
+                            <td>HRIS, Training LMS, ServiceNow</td>
+                            <td>95.7%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Workflow Details -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Featured Workflow: Complete Account Provisioning</h2>
+                </div>
+
+                <div class="workflow-timeline">
+                    <div class="workflow-step completed">
+                        <h4>1. HRIS Trigger</h4>
+                        <p>New employee record created in Workday with start date</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>2. Create Azure AD Account</h4>
+                        <p>Username generated, account created, added to base security groups</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>3. Provision M365 Licenses</h4>
+                        <p>Assign appropriate licenses, create email, setup OneDrive, add to Teams</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>4. Okta SSO Setup</h4>
+                        <p>Create Okta account, configure MFA, assign applications based on role</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>5. Slack Workspace Access</h4>
+                        <p>Send invitation, add to default channels, assign to team workspace</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>6. Role-Based Permissions</h4>
+                        <p>Query role from HRIS, apply department-specific access policies</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>7. Notification & Tracking</h4>
+                        <p>Notify manager, IT, HR. Create ServiceNow ticket for tracking</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+
+                    <div class="workflow-step completed">
+                        <h4>8. AI Verification</h4>
+                        <p>AI validates all accounts created successfully, flags any issues</p>
+                        <span class="status-badge status-completed">Automated</span>
+                    </div>
+                </div>
+
+                <div class="integration-features">
+                    <h4>Integration Points:</h4>
+                    <ul>
+                        <li><strong>Workday HRIS:</strong> Employee data source, trigger event</li>
+                        <li><strong>Azure Active Directory:</strong> Primary identity provider</li>
+                        <li><strong>Microsoft 365:</strong> Email, productivity apps, collaboration</li>
+                        <li><strong>Okta:</strong> SSO, MFA, application access management</li>
+                        <li><strong>Slack:</strong> Team communication and collaboration</li>
+                        <li><strong>ServiceNow:</strong> Ticket creation and workflow tracking</li>
+                        <li><strong>AI Engine:</strong> Validation, verification, anomaly detection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Insights Tab -->
+        <div id="ai-insights" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">AI-Powered Insights & Predictions</h2>
+                    <button class="btn btn-secondary" onclick="generateInsights()">Refresh Insights</button>
+                </div>
+
+                <div class="alert alert-info">
+                    <strong>Data Sources:</strong> Analyzing data from Workday HRIS, Azure AD, Okta, M365, Slack, and ServiceNow to generate intelligent insights.
+                </div>
+
+                <div class="ai-insights">
+                    <div class="insight-card">
+                        <h4>Predictive Analytics (HRIS + Historical Data)</h4>
+                        <p>Based on historical data from Workday HRIS and seasonal patterns, we predict 15 new hires in the next quarter. Current onboarding capacity can handle 18 simultaneous onboardings. No bottlenecks expected. Recommendation: Begin recruiting process 6 weeks in advance.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Risk Detection (IAM Access Logs + AI Anomaly Detection)</h4>
+                        <p>AI detected unusual access pattern: Mike Chen accessed 47 confidential files in the last 48 hours before exit. Cross-referencing with Azure AD logs shows 3x normal file access rate. Okta logs indicate 12 app logins outside normal hours. Recommended action: Immediate access audit and data loss prevention review.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Process Optimization (Cross-System Analytics)</h4>
+                        <p>Onboarding time reduced by 40% since implementing AI automation. Average completion time: 2.3 days (previously 3.8 days). Analysis of workflow data shows top time-saver: Automated account provisioning across AD, M365, and Slack (saves 4.2 hours per employee). AI recommends extending automation to GitHub and VPN access.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Compliance Score (Multi-System Audit)</h4>
+                        <p>Overall compliance rate: 97.8% across all integrated systems. AI audit found 3 minor issues: 2 delayed background checks in Workday, 1 incomplete security training in LMS. Azure AD shows all users have MFA enabled. Okta audit confirms no orphaned accounts. AI has automatically scheduled remediation tasks in ServiceNow.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Recommendation (ML-Based Insights)</h4>
+                        <p>Engineering department has 65% faster onboarding than average. ML analysis of workflow data reveals their custom checklist template and dedicated onboarding buddy system are key success factors. Recommend applying their template to other departments. Estimated efficiency gain: 25% across organization. ROI: 180 hours saved quarterly.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Trend Analysis (12-Month Historical Data)</h4>
+                        <p>Exit rate stable at 8% annually based on HRIS termination data. Peak resignation period: January-February (correlates with bonus payout cycle). AI model predicts 23% increase in Q1 departures. Slack sentiment analysis shows decreased engagement in Q4. Recommend scheduling retention initiatives and compensation reviews in Q4 to reduce Q1 turnover.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Security Intelligence (IAM + Behavioral Analysis)</h4>
+                        <p>AI monitoring of access logs identified 3 high-risk scenarios this month: unusual login times (8 instances), privilege escalation attempts (2 instances), data export anomalies (1 instance). All flagged users contacted for verification. 100% resolved as legitimate business needs. AI model improving detection accuracy: currently 95.3%.</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Training Recommendations (Skills Gap Analysis)</h4>
+                        <p>Analysis of M365 usage patterns and support tickets reveals 67% of employees rarely use advanced Excel features despite job requirements. Slack collaboration metrics show 40% underutilization of key features. AI recommends targeted training programs: Excel Advanced (42 users), Slack Best Practices (67 users), Cybersecurity Awareness (18 users requiring refresh).</p>
+                    </div>
+
+                    <div class="insight-card">
+                        <h4>Time-to-Productivity Analysis (Integration Data)</h4>
+                        <p>Cross-system analysis shows average time-to-productivity: 18 days. New hires in Engineering reach productivity 35% faster (12 days) due to automated dev environment setup via GitHub + AWS integration. Sales team slowest (24 days) - bottleneck identified: manual CRM access provisioning. AI recommends automating Salesforce onboarding workflow. Estimated improvement: 8 days reduction.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Models Dashboard -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Active AI Models</h2>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Model Name</th>
+                            <th>Purpose</th>
+                            <th>Data Sources</th>
+                            <th>Accuracy</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Attrition Predictor</strong></td>
+                            <td>Predict employee departures</td>
+                            <td>HRIS, Slack, Email</td>
+                            <td>94.2%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Anomaly Detector</strong></td>
+                            <td>Identify unusual access patterns</td>
+                            <td>AD, Okta, M365</td>
+                            <td>95.3%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hiring Forecaster</strong></td>
+                            <td>Predict staffing needs</td>
+                            <td>HRIS, Budget Data</td>
+                            <td>91.7%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Risk Scorer</strong></td>
+                            <td>Assess security risks</td>
+                            <td>IAM, Logs, Behavior</td>
+                            <td>96.8%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Process Optimizer</strong></td>
+                            <td>Identify workflow improvements</td>
+                            <td>All Systems</td>
+                            <td>89.4%</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Compliance Tab -->
+        <div id="compliance" class="tab-content">
+            <div class="content-card">
+                <div class="card-header">
+                    <h2 class="card-title">Security & Compliance Dashboard</h2>
+                    <button class="btn btn-secondary" onclick="runComplianceCheck()">Run Audit</button>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="stat-card">
+                        <h3>Compliance Score</h3>
+                        <div class="stat-value">97.8%</div>
+                        <div class="stat-trend">↑ 2.1% improvement</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Active Access</h3>
+                        <div class="stat-value">342</div>
+                        <div class="stat-trend">All authorized</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Pending Reviews</h3>
+                        <div class="stat-value">7</div>
+                        <div class="stat-trend">Within SLA</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Security Incidents</h3>
+                        <div class="stat-value">0</div>
+                        <div class="stat-trend">Clean record</div>
+                    </div>
+                </div>
+
+                <div class="alert alert-info">
+                    <strong>Automated Compliance:</strong> AI continuously monitors all access points and automatically flags anomalies. Next quarterly audit scheduled for December 15, 2025.
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Compliance Item</th>
+                            <th>Status</th>
+                            <th>Last Check</th>
+                            <th>Next Review</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Access Control Audit</td>
+                            <td><span class="status-badge status-completed">Passed</span></td>
+                            <td>Oct 1, 2025</td>
+                            <td>Nov 1, 2025</td>
+                            <td><button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">View Report</button></td>
+                        </tr>
+                        <tr>
+                            <td>Background Checks</td>
+                            <td><span class="status-badge status-in-progress">In Progress</span></td>
+                            <td>Oct 3, 2025</td>
+                            <td>Oct 10, 2025</td>
+                            <td><button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">View Status</button></td>
+                        </tr>
+                        <tr>
+                            <td>Security Training</td>
+                            <td><span class="status-badge status-completed">Passed</span></td>
+                            <td>Sep 28, 2025</td>
+                            <td>Oct 28, 2025</td>
+                            <td><button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">View Report</button></td>
+                        </tr>
+                        <tr>
+                            <td>Data Access Logs</td>
+                            <td><span class="status-badge status-active">Monitored</span></td>
+                            <td>Real-time</td>
+                            <td>Continuous</td>
+                            <td><button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">View Logs</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- New Onboarding Modal -->
+        <div id="newOnboardingModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Start New Employee Onboarding</h2>
+                    <span class="close-modal" onclick="closeModal('newOnboardingModal')">&times;</span>
+                </div>
+                <form onsubmit="submitOnboarding(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Department *</label>
+                            <select class="form-control" required>
+                                <option value="">Select Department</option>
+                                <option>Engineering</option>
+                                <option>Sales</option>
+                                <option>Marketing</option>
+                                <option>Product</option>
+                                <option>Human Resources</option>
+                                <option>Finance</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Position *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Start Date *</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Manager</label>
+                        <select class="form-control">
+                            <option value="">Select Manager</option>
+                            <option>John Smith</option>
+                            <option>Lisa Anderson</option>
+                            <option>Robert Taylor</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Special Requirements</label>
+                        <textarea class="form-control" rows="3" placeholder="Any special equipment, software, or access requirements..."></textarea>
+                    </div>
+                    <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px;">
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('newOnboardingModal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Start Onboarding</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- New Offboarding Modal -->
+        <div id="newOffboardingModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Initiate Exit Process</h2>
+                    <span class="close-modal" onclick="closeModal('newOffboardingModal')">&times;</span>
+                </div>
+                <form onsubmit="submitOffboarding(event)">
+                    <div class="form-group">
+                        <label>Employee *</label>
+                        <select class="form-control" required>
+                            <option value="">Select Employee</option>
+                            <option>Sarah Johnson - Engineering</option>
+                            <option>Mike Chen - Marketing</option>
+                            <option>Emily Rodriguez - Sales</option>
+                            <option>David Lee - Product</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Last Working Day *</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Exit Reason *</label>
+                            <select class="form-control" required>
+                                <option value="">Select Reason</option>
+                                <option>Resignation</option>
+                                <option>Termination</option>
+                                <option>Retirement</option>
+                                <option>Contract End</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Knowledge Transfer Required</label>
+                        <select class="form-control">
+                            <option>No</option>
+                            <option selected>Yes - Schedule sessions</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Equipment to Return</label>
+                        <textarea class="form-control" rows="3" placeholder="Laptop, phone, access cards, keys..."></textarea>
+                    </div>
+                    <div class="alert alert-warning">
+                        <strong>Automated Actions:</strong> Upon submission, AI will automatically: disable accounts on last day, revoke access, schedule equipment return, and notify relevant teams.
+                    </div>
+                    <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px;">
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('newOffboardingModal')">Cancel</button>
+                        <button type="submit" class="btn btn-danger">Initiate Exit Process</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Workflow Details Modal -->
+        <div id="workflowModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="workflowTitle">Workflow Details</h2>
+                    <span class="close-modal" onclick="closeModal('workflowModal')">&times;</span>
+                </div>
+                <div id="workflowContent"></div>
+            </div>
+        </div>
+
+        <!-- New Automation Modal -->
+        <div id="newAutomationModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Create Automation Workflow</h2>
+                    <span class="close-modal" onclick="closeModal('newAutomationModal')">&times;</span>
+                </div>
+                <form onsubmit="submitAutomation(event)">
+                    <div class="form-group">
+                        <label>Workflow Name *</label>
+                        <input type="text" class="form-control" required placeholder="e.g., Laptop Provisioning">
+                    </div>
+                    <div class="form-group">
+                        <label>Trigger Event *</label>
+                        <select class="form-control" required>
+                            <option value="">Select Trigger</option>
+                            <option>New hire confirmed</option>
+                            <option>Role assigned</option>
+                            <option>5 days before start date</option>
+                            <option>Last day reached</option>
+                            <option>Exit initiated</option>
+                            <option>Custom date/time</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Actions to Automate *</label>
+                        <textarea class="form-control" rows="4" required placeholder="Describe the actions to be automated..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Notification Recipients</label>
+                        <input type="text" class="form-control" placeholder="Enter email addresses separated by commas">
+                    </div>
+                    <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px;">
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('newAutomationModal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Create Workflow</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
